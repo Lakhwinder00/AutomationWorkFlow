@@ -1,0 +1,9 @@
+[project]
+name = "zapier-python-fast-api"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.135.0",
+    "fastapi-mcp>=0.4.0",
+    "httpx>=0.28.0",
+]
